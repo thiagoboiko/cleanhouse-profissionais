@@ -1,0 +1,29 @@
+{
+  "name": "cleanhouse-profissionais-service",
+  "version": "1.0.0",
+  "description": "Microserviço de Profissionais do CleanHouse com Azure SQL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "init-db": "node src/config/initDatabase.js"
+  },
+  "keywords": [
+    "cleanhouse",
+    "microservice",
+    "azure-sql"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mssql": "^10.0.1",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-validator": "^7.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
